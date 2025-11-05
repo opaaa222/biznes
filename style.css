@@ -1,0 +1,43 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+
+}
+
+
+.about{
+width: 100%;
+height: 80vh;
+background-color: aqua;
+}
+
+.marc{
+width: 50%;
+height: 80vh;
+background-color: antiquewhite;
+display: flex;
+justify-content: end;
+
+}
+
+.bagana{
+width: 60%;
+height: 70vh;
+background-color: bisque;
+
+}
+
+
+.marj{
+width: 50%;
+height: 80vh;
+background-color: chartreuse;
+background-image: url();
+background-size: cover;
+background-position: center;
+
+
+}
+
+
